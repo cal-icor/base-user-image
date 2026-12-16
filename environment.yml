@@ -36,7 +36,7 @@ dependencies:
   - xeus-cling==0.15.3
 
   # vscode
-  - code-server==4.124.2
+  - code-server==4.150.0
   - brotli-python>=1.2.1  # CVE-2026-111497
   - jupyter-vscode-proxy==0.7
   - jupyter-server-proxy==4.5.0
@@ -49,6 +49,8 @@ dependencies:
   - s3fs==2026.9.0
 
   # data science
+  - altair==6.4.0
+  - bokeh==3.10.2
   - datascience==0.18.1
   - matplotlib-base==3.11.2
   - numpy==2.4.6
@@ -58,6 +60,7 @@ dependencies:
   - openpyxl==3.1.5
   - pandas==3.0.3
   - plotly==6.8.0
+  - plotnine==0.15.9
   - pyarrow==25.0.0
   - mkl<2026.2  # conda-forge/intel_repack-feedstock#145
   - pytorch==2.12.0
