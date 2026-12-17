@@ -30,6 +30,7 @@ packages = list(
   "RColorBrewer" = "1.1-3", # https://github.com/cal-icor/csumb-user-image/issues/1
   "car" = "3.1-3", # https://github.com/cal-icor/cal-icor-hubs/issues/163
   "colorspace" = "2.1-2", # https://github.com/cal-icor/csumb-user-image/issues/1
+  "cowplot" = "1.1.3",
   "esquisse" = "2.1.0", # https://github.com/cal-icor/cal-icor-hubs/issues/294
   "extrafont" = "0.20", # https://github.com/cal-icor/csumb-user-image/issues/25
   "flexdashboard" = "0.6.2", # https://github.com/cal-icor/csumb-user-image/issues/25
